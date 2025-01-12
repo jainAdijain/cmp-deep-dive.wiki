@@ -11,3 +11,12 @@
 in order to disable that style encapsulation we use `NONE`
 
 By Default, Component styles are scoped to the Component to which they belong.
+
+
+**Shadow DOM**
+Its a browser feature that allows you to attach hidden DOM structures to DOM elements.
+For eg: The built-in <video> element hides a more complex DOM tree that's used internally.
+
+For CSS styling, the Shadow DOM can be used to scope CSS styles to that hidden tree - instead of applying styles globally to the entire page.
+
+Angular can **emulate** this Shadow DOM browser feature for its own component.
